@@ -3,489 +3,129 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f8dce7">
-<title>Joyeux anniversaire, Rose !</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joyeux anniversaire Rose ❤️</title>
 <style>
-:root{
---pink:#f4b8cd;
---deep:#a94d70;
---gold:#e4bd70;
---cream:#fffafc;
-}
-
 *{box-sizing:border-box}
-
 body{
-margin:0;
-min-height:100vh;
-overflow-x:hidden;
-font-family:Georgia,serif;
-color:#82425c;
-background:radial-gradient(circle at top,#fff 0,#fff5f8 42%,#f7dce7 100%);
-display:flex;
-justify-content:center;
-padding:28px 14px;
+margin:0;min-height:100vh;
+font-family:Georgia,serif;text-align:center;
+background:linear-gradient(135deg,#ffe5ef,#fff8ed,#f8c8d9);
+color:#873d5b;overflow-x:hidden;
 }
-
-.page{
-width:min(100%,580px);
-text-align:center;
-position:relative;
-z-index:2;
+h1{padding:25px 10px 0;font-size:27px}
+#gift{
+position:relative;width:190px;height:145px;
+margin:100px auto 35px;cursor:pointer;
 }
-
-.eyebrow{
-letter-spacing:.22em;
-text-transform:uppercase;
-font:600 11px Arial;
-color:#b16b86;
+.base{
+position:absolute;bottom:0;width:190px;height:105px;
+background:linear-gradient(135deg,#d9a441,#f9df91);
+border:3px solid #b77b2c;border-radius:5px;
 }
-
-h1{
-font-size:clamp(34px,9vw,54px);
-color:#a94d70;
-font-weight:normal;
-margin:10px 0 5px;
+.lid{
+position:absolute;top:22px;left:-10px;
+width:210px;height:35px;
+background:linear-gradient(135deg,#f7d77e,#c18a35);
+border:3px solid #ad7628;border-radius:5px;
+transform-origin:left bottom;transition:transform 1s;
+z-index:3;
 }
-
-.jp{font:26px Arial;color:#b96b88}
-
-.intro{
-font:15px/1.6 Arial;
-color:#98677a;
-margin:0 auto 20px;
+.ribbon{
+position:absolute;left:80px;top:0;width:30px;height:145px;
+background:#a94d70;z-index:2;
 }
-
-.stage{
-min-height:360px;
-display:grid;
-place-items:center;
-position:relative;
-border:1px solid #e4bd70;
-border-radius:28px;
-background:linear-gradient(145deg,#fff, #ffeaf2);
-box-shadow:0 18px 45px #9c537326;
-overflow:hidden;
-padding:20px 12px;
-}
-
-/* COFFRET LUXUEUX */
-
-.gift-wrap{
-position:relative;
-width:250px;
-height:235px;
-border:0;
-background:none;
-cursor:pointer;
-transition:transform .3s;
-}
-
-.gift-wrap:hover{transform:scale(1.04)}
-
-.gift-base{
-position:absolute;
-bottom:12px;
-left:25px;
-width:200px;
-height:135px;
-border:2px solid #d6ad62;
-border-radius:12px 12px 20px 20px;
-background:linear-gradient(100deg,#d77e9f,#ffe4ee 45%,#c96c91);
-box-shadow:0 15px 25px #81435b40;
-}
-
-.gift-lid{
-position:absolute;
-top:48px;
-left:15px;
-width:220px;
-height:48px;
-z-index:5;
-border:2px solid #e4bd70;
-border-radius:12px;
-background:linear-gradient(100deg,#d77e9f,#fff0f5 50%,#c96c91);
-transform-origin:12% 85%;
-transition:transform 1s ease;
-box-shadow:0 5px 12px #81435b30;
-}
-
-.ribbon-v{
-position:absolute;
-z-index:6;
-left:108px;
-top:49px;
-width:35px;
-height:135px;
-background:linear-gradient(90deg,#fff0c9,#d6ad62,#fff4d6);
-}
-
-.ribbon-h{
-position:absolute;
-z-index:6;
-left:25px;
-top:100px;
-width:200px;
-height:25px;
-background:linear-gradient(#fff0c9,#d6ad62,#fff4d6);
-}
-
 .bow{
-position:absolute;
-z-index:7;
-top:10px;
-left:87px;
-width:80px;
-height:50px;
-transition:transform 1s;
+position:absolute;top:-22px;left:68px;
+font-size:48px;z-index:4;
 }
-
-.bow:before,.bow:after{
-content:"";
-position:absolute;
-width:42px;
-height:32px;
-border:8px solid #d6ad62;
-border-radius:70% 20% 70% 20%;
-box-shadow:0 0 12px #fff0b5;
+#gift.open .lid{transform:translate(-20px,-65px) rotate(-25deg)}
+#gift.open .bow{transform:translateY(-65px);transition:1s}
+#hint{font-size:16px}
+#message{
+display:none;max-width:600px;margin:25px auto;
+padding:20px;line-height:1.8;
+background:#fffafcdd;border-radius:18px;
+box-shadow:0 5px 25px #b66b8533;
 }
-
-.bow:before{left:0;transform:rotate(18deg)}
-.bow:after{right:0;transform:scaleX(-1) rotate(18deg)}
-
-.tag{
-position:absolute;
-z-index:8;
-left:78px;
-top:132px;
-width:95px;
-padding:8px 3px;
-background:#fff9ec;
-border:1px solid #d6ad62;
-border-radius:6px;
-color:#a94d70;
-font:19px Arial;
-box-shadow:0 3px 12px #8b536033;
+#message h2{color:#a94d70}
+#message img{width:180px;border-radius:12px}
+button{
+border:0;border-radius:25px;padding:12px 20px;
+background:#a94d70;color:white;font-size:15px;
+margin:15px;cursor:pointer;
 }
-
-.gift-wrap.open .gift-lid{
-transform:translate(-35px,-115px) rotate(-25deg);
+.float{
+position:fixed;bottom:-30px;pointer-events:none;
+animation:rise 7s linear forwards;z-index:5;
 }
-
-.gift-wrap.open .bow{
-transform:translate(-35px,-115px) rotate(-25deg);
-}
-
-.gift-wrap.open .tag{
-opacity:0;
-transition:opacity .3s;
-}
-
-.hint{font:13px Arial;color:#a36b80;margin:14px 0}
-
-/* MESSAGE */
-
-.message{
-display:none;
-padding:22px 14px;
-animation:appear .9s ease both;
-max-width:500px;
-margin:auto;
-}
-
-.message.show{display:block}
-
-.message h2{
-color:#a94d70;
-font-size:clamp(24px,6vw,30px);
-font-weight:normal;
-}
-
-.message p{
-font:15px/1.85 Arial;
-color:#80566a;
-margin:0 auto 13px;
-}
-
-.cake{
-display:block;
-width:min(100%,330px);
-max-height:270px;
-object-fit:cover;
-border-radius:18px;
-margin:20px auto 8px;
-border:4px solid white;
-box-shadow:0 8px 25px #9c537033;
-}
-
-.replay{
-margin-top:12px;
-border:1px solid #d6ad62;
-border-radius:30px;
-padding:11px 20px;
-background:#fff;
-color:#9c5270;
-font:13px Arial;
-cursor:pointer;
-}
-
-.credit{font:11px Arial;color:#a77a8d}
-
-/* ANIMATIONS */
-
-.floating{
-position:fixed;
-top:110%;
-pointer-events:none;
-z-index:3;
-animation:floatUp linear forwards;
-opacity:0;
-}
-
-@keyframes floatUp{
-0%{transform:translateY(0) rotate(0deg);opacity:0}
-15%{opacity:.9}
-85%{opacity:.9}
-100%{transform:translateY(-120vh) rotate(360deg);opacity:0}
-}
-
-.sparkle{
-position:fixed;
-pointer-events:none;
-z-index:3;
-color:#d6ad62;
-animation:twinkle 2s ease-in-out infinite alternate;
-}
-
-@keyframes twinkle{
-from{opacity:.2;transform:scale(.5)}
-to{opacity:1;transform:scale(1.5)}
-}
-
-@keyframes appear{
-from{opacity:0;transform:translateY(15px)}
-to{opacity:1;transform:translateY(0)}
-}
-
-@media(max-width:420px){
-.stage{min-height:330px}
-.gift-wrap{transform:scale(.9)}
-.message{padding-left:4px;padding-right:4px}
+@keyframes rise{
+to{transform:translateY(-110vh) rotate(360deg);opacity:0}
 }
 </style>
 </head>
-
 <body>
+<h1>🎀 Une surprise pour toi, Rose 🌹</h1>
 
-<div class="page">
-
-<div class="eyebrow">Une petite surprise pour toi</div>
-<h1>Salut Rose</h1>
-<div class="jp">ローズ</div>
-
-<p class="intro">
-Un petit cadeau rempli de douceur t'attend… 💗
-</p>
-
-<section class="stage">
-
-<div>
-
-<button class="gift-wrap" id="gift" aria-label="Ouvrir le cadeau">
-
-<span class="gift-lid"></span>
-<span class="bow"></span>
-<span class="gift-base"></span>
-<span class="ribbon-v"></span>
-<span class="ribbon-h"></span>
-<span class="tag">ローズ</span>
-
-</button>
-
-<div class="hint" id="hint">
-Appuie sur la boîte pour l'ouvrir 🎁
+<div id="gift" onclick="openGift()">
+<div class="bow">🎀</div>
+<div class="lid"></div>
+<div class="base"></div>
+<div class="ribbon"></div>
 </div>
+<p id="hint">✨ Appuie sur la boîte pour découvrir ton cadeau ✨</p>
 
-<div class="message" id="message">
-
+<div id="message">
 <h2>❤️ Joyeux anniversaire, Rose ! 🌹</h2>
-let audioContext;
-let musicPlaying = false;
-
-function playBirthdayMelody(){
-
-if(musicPlaying) return;
-
-audioContext = new (window.AudioContext || window.webkitAudioContext)();
-musicPlaying = true;
-
-const notes = [
-[523.25,0],[659.25,0.5],[783.99,1],
-[659.25,1.5],[698.46,2],[783.99,2.5],
-[880,3],[783.99,3.5],[659.25,4],
-[587.33,4.5],[523.25,5],[587.33,5.5],
-[659.25,6],[523.25,7],[440,7.5],
-[523.25,8],[659.25,8.5],[783.99,9],
-[880,10],[783.99,10.5],[659.25,11],
-[523.25,12]
-];
-
-const start = audioContext.currentTime + 0.1;
-
-notes.forEach(([frequency,time])=>{
-
-const oscillator=audioContext.createOscillator();
-const gain=audioContext.createGain();
-
-oscillator.type="sine";
-oscillator.frequency.value=frequency;
-
-gain.gain.setValueAtTime(0,start+time);
-gain.gain.linearRampToValueAtTime(0.16,start+time+0.04);
-gain.gain.exponentialRampToValueAtTime(0.001,start+time+0.65);
-
-oscillator.connect(gain);
-gain.connect(audioContext.destination);
-
-oscillator.start(start+time);
-oscillator.stop(start+time+0.7);
-
-});
-
-setTimeout(()=>{
-musicPlaying=false;
-},13500);
-
-}
-
-document.getElementById("musicBtn").addEventListener("click",playBirthdayMelody);
-<p><strong>Ohio Rose sama lakal bi mais quand je t'aime trop 🫂🌸</strong></p>
-
-<p>
-Aujourd'hui est un jour particulier, un jour qui mérite d'être célébré avec beaucoup de joie, de douceur et d'amour. C'est le jour où une personne merveilleuse comme toi a vu le jour.
-</p>
-
-<p>
-En ce jour spécial, je voudrais prendre quelques instants pour te souhaiter tout le bonheur que ton cœur peut contenir. Que cette nouvelle année de ta vie soit remplie de belles surprises, de réussites, de paix, de santé et de moments inoubliables.
-</p>
-
-<p>
-Rose, je ne sais pas si les mots suffiront à exprimer tout ce que je voudrais te souhaiter aujourd'hui, mais je tiens à ce que tu saches une chose : tu mérites de belles choses. Tu mérites de sourire sans raison, de voir tes rêves se réaliser et de rencontrer chaque jour de nouvelles raisons d'être heureuse.
-</p>
-
-<p>
-Je te souhaite de ne jamais perdre cette lumière qui fait de toi une personne particulière. Même lorsque les journées seront difficiles, j'espère que tu trouveras toujours la force de continuer à avancer et de croire en de meilleurs lendemains.
-</p>
-
-<p>
-Que Dieu veille sur toi, protège tes pas, bénisse tes projets et t'accorde de nombreuses années remplies de bonheur.
-</p>
-
-<p>
-Et si je pouvais faire un seul souhait supplémentaire pour toi, ce serait que cette journée reste gravée dans ta mémoire comme un magnifique souvenir.
-</p>
-
-<p>
-Profite de chaque instant, souris, célèbre ta vie et n'oublie jamais à quel point ton existence est précieuse.
-</p>
-
-<p><strong>Joyeux anniversaire, Rose ! ❤️</strong></p>
-
-<p>
-Santé, prospérité, amour… et surtout, Jésus dans ta vie. 💗
-</p>
-
+<button onclick="playMelody()">🎹 Écouter la mélodie</button>
+<p>Ohio Rose sama lakal bi mais quand je t'aime trop 🫂🌸</p>
+<p>Aujourd'hui est un jour particulier, un jour qui mérite d'être célébré avec beaucoup de joie, de douceur et d'amour. C'est le jour où une personne merveilleuse comme toi a vu le jour.</p>
+<p>En ce jour spécial, je voudrais prendre quelques instants pour te souhaiter tout le bonheur que ton cœur peut contenir. Que cette nouvelle année de ta vie soit remplie de belles surprises, de réussites, de paix, de santé et de moments inoubliables.</p>
+<p>Rose, je ne sais pas si les mots suffiront à exprimer tout ce que je voudrais te souhaiter aujourd'hui, mais je tiens à ce que tu saches une chose : tu mérites de belles choses. Tu mérites de sourire sans raison, de voir tes rêves se réaliser et de rencontrer chaque jour de nouvelles raisons d'être heureuse.</p>
+<p>Je te souhaite de ne jamais perdre cette lumière qui fait de toi une personne particulière. Même lorsque les journées seront difficiles, j'espère que tu trouveras toujours la force de continuer à avancer et de croire en de meilleurs lendemains.</p>
+<p>Que Dieu veille sur toi, protège tes pas, bénisse tes projets et t'accorde de nombreuses années remplies de bonheur.</p>
+<p>Et si je pouvais faire un seul souhait supplémentaire pour toi, ce serait que cette journée reste gravée dans ta mémoire comme un magnifique souvenir.</p>
+<p>Profite de chaque instant, souris, célèbre ta vie et n'oublie jamais à quel point ton existence est précieuse.</p>
+<h2>Joyeux anniversaire, Rose ! ❤️</h2>
+<p>Santé, prospérité, amour… et surtout, Jésus dans ta vie. 💗</p>
 <p>Avec mes meilleurs vœux pour toi. 🌹</p>
-
-<img class="cake"
-src="https://images.unsplash.com/photo-1590174709246-f95754d54cc1?auto=format&fit=crop&fm=jpg&q=85&w=1000"
-alt="Gâteau d'anniversaire">
-
-<div class="credit">Une petite douceur pour toi ❤️</div>
-
-<button class="replay" id="replay">
-Revoir la surprise 🎁
-</button>
-
-</div>
-</div>
-</section>
-
-<p class="hint">Avec plein de bonnes pensées 🤍</p>
-
+<div style="font-size:65px">🎂</div>
 </div>
 
 <script>
-const gift=document.getElementById('gift');
-const message=document.getElementById('message');
-const hint=document.getElementById('hint');
-
 function openGift(){
-gift.classList.add('open');
-hint.style.display='none';
-
+document.getElementById("gift").classList.add("open");
+document.getElementById("hint").style.display="none";
 setTimeout(()=>{
-message.classList.add('show');
-},650);
+document.getElementById("message").style.display="block";
+document.getElementById("message").scrollIntoView({behavior:"smooth"});
+},900);
 }
+function floatItem(){
+let e=document.createElement("div");
+e.className="float";
+e.textContent=["❤️","🌸","🦋","✨","💕"][Math.floor(Math.random()*5)];
+e.style.left=Math.random()*100+"vw";
+e.style.fontSize=(18+Math.random()*20)+"px";
+document.body.appendChild(e);
+setTimeout(()=>e.remove(),7000);
+}
+setInterval(floatItem,450);
 
-gift.addEventListener('click',openGift);
-
-document.getElementById('replay').addEventListener('click',()=>{
-message.classList.remove('show');
-gift.classList.remove('open');
-hint.style.display='block';
-window.scrollTo({top:0,behavior:'smooth'});
+function playMelody(){
+let c=new (window.AudioContext||window.webkitAudioContext)();
+c.resume();
+let notes=[523,659,784,659,698,784,880,784,659,587,523,587,659,523,440,523,659,784,880,784,659,523];
+notes.forEach((n,i)=>{
+let o=c.createOscillator(),g=c.createGain();
+o.type="sine";o.frequency.value=n;
+g.gain.setValueAtTime(.001,c.currentTime+i*.4);
+g.gain.linearRampToValueAtTime(.12,c.currentTime+i*.4+.04);
+g.gain.exponentialRampToValueAtTime(.001,c.currentTime+i*.4+.35);
+o.connect(g);g.connect(c.destination);
+o.start(c.currentTime+i*.4);o.stop(c.currentTime+i*.4+.4);
 });
-
-/* CŒURS, FLEURS, PAPILLONS ET PAILLETTES */
-
-const symbols=[
-"❤️","💕","💗","🌸","🌹","🌷","🦋","✨","💫","⭐"
-];
-
-function createFloating(){
-const item=document.createElement('div');
-item.className='floating';
-
-item.textContent=symbols[
-Math.floor(Math.random()*symbols.length)
-];
-
-item.style.left=Math.random()*100+'vw';
-item.style.fontSize=(16+Math.random()*22)+'px';
-item.style.animationDuration=(9+Math.random()*10)+'s';
-
-document.body.appendChild(item);
-
-setTimeout(()=>item.remove(),20000);
 }
-
-setInterval(createFloating,450);
-
-/* PAILLETTES DORÉES */
-
-function createSparkle(){
-const sparkle=document.createElement('div');
-sparkle.className='sparkle';
-sparkle.textContent='✦';
-
-sparkle.style.left=Math.random()*100+'vw';
-sparkle.style.top=Math.random()*100+'vh';
-sparkle.style.fontSize=(9+Math.random()*15)+'px';
-
-document.body.appendChild(sparkle);
-
-setTimeout(()=>sparkle.remove(),3500);
-}
-
-setInterval(createSparkle,300);
-<button class="replay" id="musicBtn">
-🎹 Écouter la mélodie
-</button>
 </script>
-
 </body>
 </html>
