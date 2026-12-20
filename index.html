@@ -76,6 +76,58 @@ function openGift(){gift.classList.add('open');hint.style.display='none';window.
 gift.addEventListener('click',openGift);
 document.getElementById('replay').addEventListener('click',()=>{message.classList.remove('show');gift.classList.remove('open');hint.style.display='block';window.scrollTo({top:0,behavior:'smooth'})});
 const treats=['🧁','🍰','🎂','💗','🌸'];for(let i=0;i<17;i++){const el=document.createElement('span');el.className='float';el.textContent=treats[i%treats.length];el.style.left=(Math.random()*100)+'vw';el.style.fontSize=(17+Math.random()*13)+'px';el.style.animationDuration=(12+Math.random()*15)+'s';el.style.animationDelay=(-Math.random()*24)+'s';document.body.appendChild(el)}
+</script><style>
+.floating {
+  position: fixed;
+  top: 110%;
+  pointer-events: none;
+  z-index: 9999;
+  animation: floatUp linear infinite;
+}
+
+.heart {
+  color: #ff4d79;
+  font-size: 22px;
+}
+
+.petal {
+  color: #ffb6c1;
+  font-size: 25px;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% { opacity: 1; }
+  100% {
+    transform: translateY(-120vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+
+<script>
+function createFloating() {
+  const symbols = ["❤️", "💕", "💗", "🌸", "🌹", "🌷"];
+
+  const item = document.createElement("div");
+  item.className = "floating";
+
+  const symbol = symbols[Math.floor(Math.random() * symbols.length)];
+  item.textContent = symbol;
+
+  item.style.left = Math.random() * 100 + "vw";
+  item.style.animationDuration = (7 + Math.random() * 8) + "s";
+  item.style.fontSize = (15 + Math.random() * 20) + "px";
+
+  document.body.appendChild(item);
+
+  setTimeout(() => item.remove(), 16000);
+}
+
+setInterval(createFloating, 500);
 </script>
 </body>
 </html>
