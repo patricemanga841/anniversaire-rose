@@ -6,56 +6,37 @@
 <meta name="theme-color" content="#f8dce7">
 <title>Joyeux anniversaire, Rose !</title>
 <style>
-  :root { --pink:#f4b8cd; --deep:#a94d70; --cream:#fffafc; --gold:#d6ad62; }
-  * { box-sizing:border-box; }
-  body {
-    margin:0; min-height:100vh; overflow-x:hidden; font-family:Georgia,serif;
-    color:#82425c; background:radial-gradient(circle at top,#fff 0,#fff5f8 42%,#f7dce7 100%);
-    display:flex; align-items:center; justify-content:center; padding:28px 16px;
-  }
-  .page { width:min(100%,560px); text-align:center; position:relative; z-index:1; }
-  .eyebrow { letter-spacing:.22em; text-transform:uppercase; font:600 11px Arial,sans-serif; color:#b16b86; }
-  h1 { margin:10px 0 5px; font-size:clamp(34px,9vw,54px); color:#a94d70; font-weight:normal; }
-  .jp { font:26px Arial,sans-serif; color:#b96b88; margin:0 0 10px; }
-  .intro { font:15px/1.6 Arial,sans-serif; color:#98677a; margin:0 auto 20px; max-width:390px; }
-  .stage {
-    min-height:340px; display:grid; place-items:center; position:relative; isolation:isolate;
-    border:1px solid rgba(214,173,98,.45); border-radius:28px;
-    background:linear-gradient(145deg,rgba(255,255,255,.85),rgba(255,235,243,.78));
-    box-shadow:0 18px 45px rgba(156,83,112,.13); overflow:hidden;
-  }
-  .gift-wrap { position:relative; width:220px; height:205px; cursor:pointer; border:0; background:transparent; padding:0; transition:transform .25s; }
-  .gift-wrap:hover { transform:translateY(-4px); }
-  .gift-base {
-    position:absolute; bottom:12px; left:20px; width:180px; height:126px; border-radius:10px 10px 18px 18px;
-    background:linear-gradient(90deg,#e9a9c0,#fff0f5 48%,#e7a1ba);
-    border:2px solid #d9a0b4; box-shadow:0 14px 20px rgba(125,67,91,.16);
-  }
-  .gift-lid {
-    position:absolute; top:44px; left:10px; width:200px; height:43px; z-index:3; border-radius:9px;
-    background:linear-gradient(90deg,#d98eaa,#fff0f5 48%,#d98eaa); border:2px solid #d5a0b2;
-    transform-origin:12% 85%; transition:transform .9s cubic-bezier(.2,.8,.2,1), top .9s;
-  }
-  .ribbon-v { position:absolute; z-index:4; left:93px; top:45px; width:34px; height:125px; background:linear-gradient(90deg,#fff0c9,#d6ad62,#fff0c9); }
-  .ribbon-h { position:absolute; z-index:4; left:20px; top:92px; width:180px; height:24px; background:linear-gradient(#fff0c9,#d6ad62,#fff0c9); }
-  .bow { position:absolute; z-index:5; top:17px; left:78px; width:65px; height:42px; }
-  .bow:before,.bow:after { content:""; position:absolute; width:38px; height:28px; border:7px solid #d6ad62; border-radius:70% 20% 70% 20%; }
-  .bow:before { left:0; transform:rotate(18deg); } .bow:after { right:0; transform:scaleX(-1) rotate(18deg); }
-  .tag { position:absolute; z-index:6; left:63px; top:120px; width:94px; padding:7px 3px; border-radius:5px; background:#fffaf0; border:1px solid #d6ad62; color:#a94d70; font:18px Arial,sans-serif; box-shadow:0 2px 6px #9b6b7b22; }
-  .gift-wrap.open .gift-lid { transform:translate(-30px,-95px) rotate(-22deg); top:0; }
-  .gift-wrap.open .bow { transform:translate(-30px,-95px) rotate(-22deg); transition:transform .9s; }
-  .gift-wrap.open .tag { opacity:0; transition:opacity .25s; }
-  .hint { font:13px Arial,sans-serif; color:#a36b80; margin:14px 0 0; }
-  .message { display:none; padding:23px 20px 27px; animation:appear .8s ease both; }
-  .message.show { display:block; }
-  .message h2 { color:#a94d70; font-size:28px; font-weight:normal; margin:0 0 12px; }
-  .message p { font:15px/1.8 Arial,sans-serif; color:#80566a; margin:0 auto; max-width:400px; }
-  .cake-row { font-size:28px; letter-spacing:8px; margin-top:18px; }
-  .replay { margin-top:18px; border:1px solid #d6ad62; border-radius:30px; padding:10px 18px; background:#fff; color:#9c5270; font:13px Arial,sans-serif; cursor:pointer; }
-  .float { position:fixed; pointer-events:none; z-index:0; opacity:.75; animation:drift linear infinite; }
-  @keyframes drift { from { transform:translateY(110vh) rotate(0deg); } to { transform:translateY(-15vh) rotate(25deg); } }
-  @keyframes appear { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
-  @media (max-width:420px) { .stage{min-height:315px}.gift-wrap{transform:scale(.9)}.gift-wrap:hover{transform:scale(.9) translateY(-4px)} }
+:root{--pink:#f4b8cd;--deep:#a94d70;--cream:#fffafc;--gold:#d6ad62}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;overflow-x:hidden;font-family:Georgia,serif;color:#82425c;background:radial-gradient(circle at top,#fff 0,#fff5f8 42%,#f7dce7 100%);display:flex;align-items:center;justify-content:center;padding:28px 14px}
+.page{width:min(100%,580px);text-align:center;position:relative;z-index:1}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:600 11px Arial,sans-serif;color:#b16b86}
+h1{margin:10px 0 5px;font-size:clamp(34px,9vw,54px);color:#a94d70;font-weight:normal}
+.jp{font:26px Arial,sans-serif;color:#b96b88;margin:0 0 10px}
+.intro{font:15px/1.6 Arial,sans-serif;color:#98677a;margin:0 auto 20px;max-width:390px}
+.stage{min-height:340px;display:grid;place-items:center;position:relative;isolation:isolate;border:1px solid rgba(214,173,98,.45);border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.9),rgba(255,235,243,.82));box-shadow:0 18px 45px rgba(156,83,112,.13);overflow:hidden;padding:20px 12px}
+.gift-wrap{position:relative;width:220px;height:205px;cursor:pointer;border:0;background:transparent;padding:0;transition:transform .25s}
+.gift-wrap:hover{transform:translateY(-4px)}
+.gift-base{position:absolute;bottom:12px;left:20px;width:180px;height:126px;border-radius:10px 10px 18px 18px;background:linear-gradient(90deg,#e9a9c0,#fff0f5 48%,#e7a1ba);border:2px solid #d9a0b4;box-shadow:0 14px 20px rgba(125,67,91,.16)}
+.gift-lid{position:absolute;top:44px;left:10px;width:200px;height:43px;z-index:3;border-radius:9px;background:linear-gradient(90deg,#d98eaa,#fff0f5 48%,#d98eaa);border:2px solid #d5a0b2;transform-origin:12% 85%;transition:transform .9s cubic-bezier(.2,.8,.2,1),top .9s}
+.ribbon-v{position:absolute;z-index:4;left:93px;top:45px;width:34px;height:125px;background:linear-gradient(90deg,#fff0c9,#d6ad62,#fff0c9)}
+.ribbon-h{position:absolute;z-index:4;left:20px;top:92px;width:180px;height:24px;background:linear-gradient(#fff0c9,#d6ad62,#fff0c9)}
+.bow{position:absolute;z-index:5;top:17px;left:78px;width:65px;height:42px}
+.bow:before,.bow:after{content:"";position:absolute;width:38px;height:28px;border:7px solid #d6ad62;border-radius:70% 20% 70% 20%}
+.bow:before{left:0;transform:rotate(18deg)}.bow:after{right:0;transform:scaleX(-1) rotate(18deg)}
+.tag{position:absolute;z-index:6;left:63px;top:120px;width:94px;padding:7px 3px;border-radius:5px;background:#fffaf0;border:1px solid #d6ad62;color:#a94d70;font:18px Arial,sans-serif;box-shadow:0 2px 6px #9b6b7b22}
+.gift-wrap.open .gift-lid{transform:translate(-30px,-95px) rotate(-22deg);top:0}.gift-wrap.open .bow{transform:translate(-30px,-95px) rotate(-22deg);transition:transform .9s}.gift-wrap.open .tag{opacity:0;transition:opacity .25s}
+.hint{font:13px Arial,sans-serif;color:#a36b80;margin:14px 0 0}
+.message{display:none;padding:22px 14px 12px;animation:appear .8s ease both;max-width:500px;margin:auto}
+.message.show{display:block}.message h2{color:#a94d70;font-size:clamp(24px,6vw,30px);font-weight:normal;margin:0 0 16px}
+.message p{font:15px/1.85 Arial,sans-serif;color:#80566a;margin:0 auto 13px;max-width:440px}
+.cake{display:block;width:min(100%,330px);height:auto;max-height:270px;object-fit:cover;border-radius:18px;margin:20px auto 8px;border:4px solid #fff;box-shadow:0 8px 25px #9c537033}
+.credit{font:11px Arial,sans-serif;color:#a77a8d;margin:5px 0 14px}
+.replay{margin-top:12px;border:1px solid #d6ad62;border-radius:30px;padding:10px 18px;background:#fff;color:#9c5270;font:13px Arial,sans-serif;cursor:pointer}
+.float{position:fixed;pointer-events:none;z-index:0;opacity:.65;animation:drift linear infinite}
+@keyframes drift{from{transform:translateY(110vh) rotate(0deg)}to{transform:translateY(-15vh) rotate(25deg)}}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:420px){.stage{min-height:315px}.gift-wrap{transform:scale(.9)}.gift-wrap:hover{transform:scale(.9) translateY(-4px)}.message{padding-left:4px;padding-right:4px}}
 </style>
 </head>
 <body>
@@ -67,15 +48,22 @@
   <section class="stage" aria-label="Boîte cadeau à ouvrir">
     <div>
       <button class="gift-wrap" id="gift" aria-label="Ouvrir la boîte cadeau">
-        <span class="gift-lid"></span><span class="bow"></span>
-        <span class="gift-base"></span><span class="ribbon-v"></span><span class="ribbon-h"></span>
-        <span class="tag">ローズ</span>
+        <span class="gift-lid"></span><span class="bow"></span><span class="gift-base"></span><span class="ribbon-v"></span><span class="ribbon-h"></span><span class="tag">ローズ</span>
       </button>
       <div class="hint" id="hint">Appuie sur la boîte pour l’ouvrir 🎁</div>
       <div class="message" id="message">
         <h2>Joyeux anniversaire, Rose ! 🌹</h2>
-        <p>Que cette journée soit remplie de joie, de sourires et de belles surprises. Je te souhaite beaucoup de bonheur, de réussite et de merveilleux moments. Profite pleinement de ta journée ! 🤍</p>
-        <div class="cake-row" aria-hidden="true">🧁 🎂 🧁</div>
+        <p><strong>À toi, chère Rose… 🌹❤️</strong></p>
+        <p>En ce jour si particulier, je tiens à te souhaiter un merveilleux anniversaire.</p>
+        <p>Aujourd'hui est une belle occasion de célébrer une personne qui mérite beaucoup de bonheur, de douceur et de belles choses dans la vie.</p>
+        <p>Rose, je te souhaite de garder toujours cette lumière qui fait de toi une personne spéciale. Que chacun de tes rêves trouve son chemin vers la réalisation, que tes journées soient remplies de sourires et que les moments difficiles ne te fassent jamais oublier toute la beauté qui t'entoure.</p>
+        <p>Je te souhaite une vie remplie de belles surprises, de personnes sincères, de réussite et surtout d'un bonheur qui ne s'efface pas avec le temps.</p>
+        <p>Que Dieu veille sur toi, protège tes pas et t'accorde tout ce que ton cœur espère de meilleur.</p>
+        <p>J'espère que cette petite surprise te donnera le sourire et te rappellera que tu mérites d'être célébrée, aujourd'hui et tous les autres jours.</p>
+        <p><strong>Joyeux anniversaire, Rose ! 🎂🌹</strong></p>
+        <p>Avec beaucoup d'affection et de tendres pensées. ❤️</p>
+        <img class="cake" src="https://images.unsplash.com/photo-1590174709246-f95754d54cc1?auto=format&fit=crop&fm=jpg&q=85&w=1000" alt="Un joli gâteau d'anniversaire rose et blanc avec des bougies" loading="lazy">
+        <div class="credit">Photo du gâteau : Maria / Unsplash</div>
         <button class="replay" id="replay">Revoir la surprise</button>
       </div>
     </div>
@@ -83,29 +71,11 @@
   <p class="hint">Avec plein de bonnes pensées 🤍</p>
 </div>
 <script>
-  const gift = document.getElementById('gift');
-  const message = document.getElementById('message');
-  const hint = document.getElementById('hint');
-  const openGift = () => {
-    gift.classList.add('open');
-    hint.style.display = 'none';
-    window.setTimeout(() => message.classList.add('show'), 450);
-  };
-  gift.addEventListener('click', openGift);
-  document.getElementById('replay').addEventListener('click', () => {
-    message.classList.remove('show'); gift.classList.remove('open');
-    hint.style.display = 'block';
-  });
-  const treats = ['🧁','🍰','🎂','💗','🌸'];
-  for (let i=0;i<17;i++) {
-    const el=document.createElement('span'); el.className='float';
-    el.textContent=treats[i%treats.length];
-    el.style.left=(Math.random()*100)+'vw';
-    el.style.fontSize=(17+Math.random()*13)+'px';
-    el.style.animationDuration=(12+Math.random()*15)+'s';
-    el.style.animationDelay=(-Math.random()*24)+'s';
-    document.body.appendChild(el);
-  }
+const gift=document.getElementById('gift'),message=document.getElementById('message'),hint=document.getElementById('hint');
+function openGift(){gift.classList.add('open');hint.style.display='none';window.setTimeout(()=>message.classList.add('show'),450)}
+gift.addEventListener('click',openGift);
+document.getElementById('replay').addEventListener('click',()=>{message.classList.remove('show');gift.classList.remove('open');hint.style.display='block';window.scrollTo({top:0,behavior:'smooth'})});
+const treats=['🧁','🍰','🎂','💗','🌸'];for(let i=0;i<17;i++){const el=document.createElement('span');el.className='float';el.textContent=treats[i%treats.length];el.style.left=(Math.random()*100)+'vw';el.style.fontSize=(17+Math.random()*13)+'px';el.style.animationDuration=(12+Math.random()*15)+'s';el.style.animationDelay=(-Math.random()*24)+'s';document.body.appendChild(el)}
 </script>
 </body>
 </html>
